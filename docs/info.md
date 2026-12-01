@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+It behaves as 8 parallel and gates for the 8 groups 
 
 ## How to test
 
-Explain how to use your project
+Randomize 2 8bits inputs and check if the output matches the and bitwise operation of the two given values.
 
 ## External hardware
 
