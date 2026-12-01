@@ -1,6 +1,6 @@
 # Tiny Tapeout project information
 project:
-  title:        "And bitwise test"      # Project title
+  title:        "And bitwise test by Segovia"      # Project title
   author:       "Santiago Segovia"      # Your name
   discord:      "N/A"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "This is a bitwise and gate. 8 bits length"      # One line description of what your project does
